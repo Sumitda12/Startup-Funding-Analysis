@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 st.set_page_config(layout='wide', page_title='Startup Analysis')
 
 
-df = pd.read_csv(r'C:\Users\Asus\Desktop\Startup-Funding-Analysis\startup_funding.csv')
+df = pd.read_csv("startup_funding.csv")
 df['Investors Name'] = df['Investors Name'].fillna('Undisclosed')
 st.sidebar.title('StartUp Funding Analysis')
 option = st.sidebar.selectbox('Select One',['Overall Analysis','StartUp','Investor'])
